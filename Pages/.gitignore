@@ -1,14 +1,17 @@
-
-# Build files
-bin/
-obj/
-
-# Visual Studio and VS Code
-.vs/
-.vscode/
-
-# Test results
-TestResults/
-
-# Mac system files
-.DS_Store
+PlanitAutomation/
+├── Base/
+│   └── BaseTest.cs
+├── Pages/
+│   ├── ContactPage.cs
+│   ├── ShopPage.cs
+│   └── CartPage.cs
+├── Tests/
+│   └── JupiterTests.cs
+├── Utilities/
+│   └── WaitHelper.cs
+├── .github/
+│   └── workflows/
+│       └── tests.yml
+├── .gitignore
+├── README.md
+└── PlanitAutomation.csproj
