@@ -1,6 +1,14 @@
+
+# Build files
 bin/
 obj/
+
+# Visual Studio and VS Code
 .vs/
 .vscode/
+
+# Test results
 TestResults/
+
+# Mac system files
 .DS_Store
